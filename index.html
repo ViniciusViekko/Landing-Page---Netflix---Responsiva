@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="img/logo-netflix.png" alt="" width="50px">
+        </div>
+
+        <nav>
+            <a href=""> Início </a>
+            <a href=""> Séries </a>
+            <a href=""> Filmes </a>
+            <a href=""> Minha lista </a>
+
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="conteudo">
+            <p class="titulo">
+                Elite
+            </p>
+
+            <p class="detalhes">
+                <span>
+                    DRAMA - 8 TEMPORADAS
+                </span>
+
+                <span class="stars">
+                    <i class="fa-solid fa-star" style="color: #f90101;"></i>
+                    <i class="fa-solid fa-star" style="color: #f90101;"></i>
+                    <i class="fa-solid fa-star" style="color: #f90101;"></i>
+                    <i class="fa-solid fa-star" style="color: #f90101;"></i>
+                    <i class="fa-solid fa-star" style="color: #f90101;"></i>
+                </span>
+
+            <p class="descricao">
+                Choque de classes na prestigiosa escola privada Las Encinas, na Espanha,
+                quando três estudantes operários ingressam por bolsa após um desabamento
+                em sua antiga escola, desencadeando conflitos, intrigas, relacionamentos e,
+                crucialmente, um assassinato que coloca todos sob suspeita, explorando temas
+                como desigualdade, preconceito, sexualidade e crimes, com cada temporada
+                trazendo novos mistérios e misturas de personagens.
+            </p>
+
+            <div class="botoes">
+                <button> <i class="fa-solid fa-play"></i>
+                    Continuar
+                </button>
+                <button> <i class="fa-solid fa-star"></i>
+                    Favorito
+                </button>
+
+            </div>
+            </p>
+        </div>
+    </section>
+
+    <section class="outros-filmes">
+        <h2>
+            INDICAÇÕES
+        </h2>
+
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide"> <img src="img/1.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/2.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/3.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/4.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/5.jpeg"> </div>
+                <div class="swiper-slide"> <img src="img/6.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/7.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/8.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/9.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/10.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/11.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/12.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/13.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/14.jpg"> </div>
+                <div class="swiper-slide"> <img src="img/15.png"> </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        2025 - Vinicius Henrique - todos os direitos reservados
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        const swiper = new Swiper('.swiper', {
+            loop: true,
+            autoplay: {
+                delay:2500,
+                disableOnInteraction: false,
+            },
+            slidesPerView:2,
+            spaceBetween: 10,
+            loop: true,
+            breakpoints: {
+                600: {
+                    loop:true,
+                    slidesPerView:3,
+                    spaceBetween: 15,
+                },
+                900: {
+                    loop:true,
+                    slidesPerView:4,
+                    spaceBetween: 15,                   
+                },
+                1200: {
+                    loop:true,
+                    slidesPerView:5,
+                    spaceBetween: 15,                     
+                }
+            }
+
+            
+        });
+    </script>
+</body>
+
+</html>
